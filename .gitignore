@@ -1,0 +1,7 @@
+# Datos originales: no se suben, se enlaza la fuente en el README
+data/raw/*
+!data/raw/.gitkeep
+
+# Archivos temporales de Excel/Office
+~$*
+*.tmp
