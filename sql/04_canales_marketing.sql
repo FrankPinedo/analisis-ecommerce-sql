@@ -1,7 +1,11 @@
 /* =====================================================================
+   Proyecto : Análisis de marketing y conversión · Maven Fuzzy Factory
    Script   : 04_canales_marketing.sql
+   Etapa    : Análisis 1 · Canales de marketing
    Pregunta : ¿Qué canales de marketing traen más ventas y cuánto
               vale cada visita según su origen?
+   Técnicas : VIEW, CASE, LEFT JOIN, COUNT(*) FILTER
+   Motor    : PostgreSQL
    ===================================================================== */
 
 

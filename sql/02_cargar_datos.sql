@@ -1,10 +1,13 @@
 /* =====================================================================
+   Proyecto : Análisis de marketing y conversión · Maven Fuzzy Factory
    Script   : 02_cargar_datos.sql
+   Etapa    : Preparación · 2 de 3
    Objetivo : Cargar los 6 CSV en las tablas.
-   Ejecución: con psql, desde la carpeta raíz del proyecto
-              (\copy es un comando de psql: lee el archivo desde TU PC,
-               así se evitan los errores de permisos del COPY del servidor).
-   Orden    : padres antes que hijos, para que las FK encuentren su fila.
+   Ejecución: Con psql, desde la carpeta raíz del proyecto.
+              \copy lee el archivo desde el equipo del usuario y evita
+              los errores de permisos del COPY del servidor.
+   Nota     : Padres antes que hijos, para que las FK encuentren su fila.
+   Motor    : PostgreSQL
    ===================================================================== */
 
 \copy products           FROM 'data/raw/products.csv'           WITH (FORMAT csv, HEADER true)

@@ -1,8 +1,11 @@
 /* =====================================================================
+   Proyecto : Análisis de marketing y conversión · Maven Fuzzy Factory
    Script   : 05_embudo_conversion.sql
+   Etapa    : Análisis 2 · Embudo de conversión
    Pregunta : ¿En qué etapa del proceso de compra se pierden más clientes?
-   Técnica  : un "flag" por sesión y por etapa con MAX(CASE ...):
-              1 si la sesión visitó esa página al menos una vez, 0 si no.
+   Técnicas : MAX(CASE ...) como flag por sesión, LATERAL (VALUES ...),
+              funciones de ventana LAG() y FIRST_VALUE()
+   Motor    : PostgreSQL
    ===================================================================== */
 
 WITH embudo_sesiones AS (

@@ -1,7 +1,10 @@
 /* =====================================================================
+   Proyecto : Análisis de marketing y conversión · Maven Fuzzy Factory
    Script   : 03_validar_carga.sql
+   Etapa    : Preparación · 3 de 3
    Objetivo : Comprobar que la carga es completa y consistente
               antes de empezar el análisis.
+   Motor    : PostgreSQL
    ===================================================================== */
 
 -- 1. INTEGRIDAD DE VOLUMEN: ¿se cargaron todas las filas?

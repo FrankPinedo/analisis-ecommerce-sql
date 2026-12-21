@@ -1,11 +1,12 @@
 /* =====================================================================
    Proyecto : Análisis de marketing y conversión · Maven Fuzzy Factory
    Script   : 01_crear_tablas.sql
+   Etapa    : Preparación · 1 de 3
    Objetivo : Crear el esquema relacional con claves primarias (PK),
               claves foráneas (FK) y restricciones de calidad.
-   Motor    : PostgreSQL
-   Orden    : primero las tablas "padre" y luego las que dependen de ellas,
+   Nota     : Primero las tablas "padre" y luego las que dependen de ellas,
               porque una FK solo puede apuntar a una tabla que ya existe.
+   Motor    : PostgreSQL
    ===================================================================== */
 
 -- Permite volver a ejecutar el script desde cero (borra en orden inverso)
