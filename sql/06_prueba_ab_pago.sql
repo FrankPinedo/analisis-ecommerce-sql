@@ -1,9 +1,9 @@
 
--- ============================================================
--- ANALISIS 3: PRUEBA A/B - PAGINA DE PAGO
--- Archivo: sql/06_prueba_ab_pago.sql
--- Objetivo: Comparar la conversion de /billing y /billing-2
--- ============================================================
+/*----------------------------------------------------------
+ ANALISIS 3: PRUEBA A/B - PAGINA DE PAGO
+ Archivo: sql/06_prueba_ab_pago.sql
+ Objetivo: Comparar la conversion de /billing y /billing-2
+  ----------------------------------------------------------*/
 
 WITH periodo_prueba AS (
     SELECT
@@ -36,7 +36,7 @@ SELECT
     COUNT(DISTINCT o.order_id) AS pedidos, 
 
     ROUND(
-        COUNT(o.order_id) * 100.0 /
+        COUNT(DISTINCT o.order_id) * 100.0 /
         COUNT(DISTINCT vp.website_session_id),
         1
     ) AS conversion_pct, 
